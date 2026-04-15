@@ -20,9 +20,13 @@
 
     body{
       font-family:'Poppins',sans-serif;
-      background:var(--bg);
+      background-image:linear-gradient(rgba(245,247,251,0.95),rgba(245,247,251,0.95)),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80');
+      background-size:cover;
+      background-position:center;
+      background-attachment:fixed;
       color:var(--text);
       scroll-behavior:smooth;
+      min-height:100vh;
     }
 
     header{
@@ -62,7 +66,10 @@
       justify-content:center;
       align-items:center;
       text-align:center;
-      background:linear-gradient(135deg,#0a3d62,#1e90ff);
+      background-image:linear-gradient(135deg,rgba(10,61,98,0.9),rgba(30,144,255,0.85)),url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80');
+      background-size:cover;
+      background-position:center;
+      background-blend-mode:multiply;
       color:white;
     }
 
@@ -90,6 +97,171 @@
     .btn:hover{
       background:#e6e6e6;
       transform:scale(1.05);
+    }
+
+    .btn a{
+      color:inherit;
+      text-decoration:none;
+      display:inline-block;
+      width:100%;
+    }
+
+    .section-intro{
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+      align-items:center;
+      justify-content:space-between;
+      margin-bottom:40px;
+    }
+
+    .section-intro p{
+      max-width:720px;
+      font-size:1.05rem;
+      line-height:1.8;
+      opacity:0.9;
+    }
+
+    .feature-grid,
+    .image-grid,
+    .services,
+    .metrics-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .feature-card,
+    .metric-card,
+    .image-card,
+    .card{
+      overflow:hidden;
+      border-radius:18px;
+      box-shadow:0 18px 35px rgba(0,0,0,0.12);
+      transition:transform 0.4s, box-shadow 0.4s;
+      background:white;
+    }
+
+    .feature-card:hover,
+    .metric-card:hover,
+    .image-card:hover,
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 25px 45px rgba(0,0,0,0.18);
+    }
+
+    .feature-card{
+      padding:28px;
+      min-height:220px;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+    .feature-icon{
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg,var(--secondary),var(--primary));
+      color:white;
+      font-size:1.4rem;
+      box-shadow:0 10px 25px rgba(30,144,255,0.25);
+    }
+
+    .feature-card h3,
+    .card h3{
+      margin:0;
+      color:var(--primary);
+      font-size:1.3rem;
+    }
+
+    .feature-card p,
+    .metric-card p,
+    .card p{
+      margin:0;
+      line-height:1.7;
+      color:#4b4b4b;
+    }
+
+    .metrics-grid{
+      margin-top:20px;
+    }
+
+    .metric-card{
+      padding:30px;
+      text-align:center;
+    }
+
+    .metric-card strong{
+      display:block;
+      font-size:2.3rem;
+      color:var(--primary);
+    }
+
+    .metric-card span{
+      display:block;
+      margin-top:10px;
+      color:#555;
+    }
+
+    .image-card img{
+      width:100%;
+      display:block;
+      object-fit:cover;
+      height:220px;
+    }
+
+    .image-card .caption{
+      padding:20px;
+      font-weight:600;
+      color:var(--primary);
+    }
+
+    .card{
+      padding:25px;
+      opacity:0;
+      transform:translateY(40px);
+    }
+
+    .card.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    footer{
+      background:var(--primary);
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    .image-card{
+      overflow:hidden;
+      border-radius:18px;
+      box-shadow:0 18px 35px rgba(0,0,0,0.12);
+      transition:transform 0.4s, box-shadow 0.4s;
+      background:white;
+    }
+
+    .image-card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 25px 45px rgba(0,0,0,0.18);
+    }
+
+    .image-card img{
+      width:100%;
+      display:block;
+      object-fit:cover;
+      height:220px;
+    }
+
+    .image-card .caption{
+      padding:20px;
+      font-weight:600;
+      color:var(--primary);
     }
 
     .services{
@@ -159,14 +331,95 @@
   <p>At NIJO IT SOLUTIONS, we specialize in designing and implementing network infrastructures including WiFi deployments, VLANs, and server systems for businesses and schools. Our team is dedicated to providing top-tier IT solutions that ensure reliability, security, and scalability.</p>
 </section>
 
+<section id="gallery">
+  <h2>Visual Highlights</h2>
+  <p class="section-description">Showcasing the bright, modern environments where NIJO IT SOLUTIONS creates powerful networks and trusted IT systems.</p>
+  <div class="image-grid">
+    <div class="image-card">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="Modern network equipment and cabling">
+      <div class="caption">Modern Network Design</div>
+    </div>
+    <div class="image-card">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Professional IT support team in office">
+      <div class="caption">Trusted IT Support</div>
+    </div>
+    <div class="image-card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" alt="Secure digital connection interface">
+      <div class="caption">Secure Connectivity</div>
+    </div>
+  </div>
+</section>
+
+<section id="why-us">
+  <h2>Why Choose NIJO IT SOLUTIONS?</h2>
+  <div class="section-intro">
+    <p>We deliver a premium, visually stunning online presence with strong technical expertise across network infrastructure, security, and support. Every project is designed to feel modern, fast, and dependable for schools and businesses.</p>
+  </div>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-icon">⚡</div>
+      <h3>Fast Deployment</h3>
+      <p>Quick rollout of networks and services with minimal downtime and strong performance from day one.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3>Security First</h3>
+      <p>Proactive protection using the latest security best practices so systems stay safe and compliant.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🌐</div>
+      <h3>Scalable Networks</h3>
+      <p>Designed to grow with your organization, delivering consistent speed and reliability as demands increase.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🤝</div>
+      <h3>Human Support</h3>
+      <p>Responsive IT support with real people ready to help whenever your team needs expert assistance.</p>
+    </div>
+  </div>
+  <div class="metrics-grid">
+    <div class="metric-card">
+      <strong>98%</strong>
+      <span>Customer satisfaction rating</span>
+    </div>
+    <div class="metric-card">
+      <strong>24/7</strong>
+      <span>Dedicated IT support coverage</span>
+    </div>
+    <div class="metric-card">
+      <strong>500+</strong>
+      <span>Network nodes optimized</span>
+    </div>
+    <div class="metric-card">
+      <strong>2</strong>
+      <span>Years of combined experience</span>
+    </div>
+  </div>
+</section>
+
 <section id="services">
   <h2>Our Services</h2>
   <div class="services">
-    <div class="card">Network Installation</div>
-    <div class="card">WiFi Setup</div>
-    <div class="card">Server Configuration</div>
-    <div class="card">Network Security</div>
-    <div class="card">IT Support</div>
+    <div class="card">
+      <h3>Network Installation</h3>
+      <p>Full design and installation of wired networks, fiber backbones, and connectivity systems for buildings and campuses.</p>
+    </div>
+    <div class="card">
+      <h3>WiFi Setup</h3>
+      <p>High-performance wireless networks with optimal coverage and secure guest access for classrooms and offices.</p>
+    </div>
+    <div class="card">
+      <h3>Server Configuration</h3>
+      <p>Reliable server deployment and management tailored to your applications, storage, and backup needs.</p>
+    </div>
+    <div class="card">
+      <h3>Network Security</h3>
+      <p>Advanced firewall solutions, VPN access, and ongoing monitoring for a protected network environment.</p>
+    </div>
+    <div class="card">
+      <h3>IT Support</h3>
+      <p>Responsive maintenance and troubleshooting that keeps systems online and teams productive.</p>
+    </div>
   </div>
 </section>
 
