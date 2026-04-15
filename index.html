@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIJO IT SOLUTIONS</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#0a3d62;
+      --secondary:#1e90ff;
+      --bg:#f5f7fb;
+      --text:#1b1b1b;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box;}
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      scroll-behavior:smooth;
+    }
+
+    header{
+      position:fixed;
+      width:100%;
+      top:0;
+      background:rgba(10,61,98,0.9);
+      backdrop-filter: blur(10px);
+      color:white;
+      padding:15px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      z-index:1000;
+    }
+
+    nav a{
+      color:white;
+      margin-left:20px;
+      text-decoration:none;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:var(--secondary);
+    }
+
+    section{
+      padding:100px 40px;
+    }
+
+    .hero{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,#0a3d62,#1e90ff);
+      color:white;
+    }
+
+    .hero h1{
+      font-size:3rem;
+      animation:fadeInDown 1s ease;
+    }
+
+    .hero p{
+      margin:20px 0;
+      animation:fadeInUp 1.2s ease;
+    }
+
+    .btn{
+      background:white;
+      color:#0a3d62;
+      padding:12px 25px;
+      border:none;
+      border-radius:30px;
+      cursor:pointer;
+      transition:0.3s;
+      animation:fadeInUp 1.5s ease;
+    }
+
+    .btn:hover{
+      background:#e6e6e6;
+      transform:scale(1.05);
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+      transition:0.4s;
+      opacity:0;
+      transform:translateY(40px);
+    }
+
+    .card.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .card:hover{
+      transform:translateY(-10px) scale(1.03);
+    }
+
+    footer{
+      background:var(--primary);
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    @keyframes fadeInDown{
+      from{opacity:0;transform:translateY(-30px);}to{opacity:1;transform:translateY(0);} }
+
+    @keyframes fadeInUp{
+      from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);} }
+
+    @media(max-width:600px){
+      .hero h1{font-size:2rem;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>NIJO IT SOLUTIONS</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Powerful IT & Networking Solutions</h1>
+  <p>Building reliable, secure and scalable networks for schools and businesses with NIJO IT SOLUTIONS.</p>
+  <button class="btn"><a href="mailto:nigelchimanikire09@gmail.com?subject=Quote Request" style="color:#0a3d62;text-decoration:none;">Get a Quote</a></button>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>At NIJO IT SOLUTIONS, we specialize in designing and implementing network infrastructures including WiFi deployments, VLANs, and server systems for businesses and schools. Our team is dedicated to providing top-tier IT solutions that ensure reliability, security, and scalability.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">Network Installation</div>
+    <div class="card">WiFi Setup</div>
+    <div class="card">Server Configuration</div>
+    <div class="card">Network Security</div>
+    <div class="card">IT Support</div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="services">
+    <div class="card">
+      <p>"NIJO IT SOLUTIONS transformed our school's network. Reliable and professional service!"</p>
+      <cite>- School Administrator</cite>
+    </div>
+    <div class="card">
+      <p>"Excellent IT support and network security. Highly recommend for businesses."</p>
+      <cite>- Business Owner</cite>
+    </div>
+    <div class="card">
+      <p>"Fast WiFi setup and ongoing maintenance. Top-notch team."</p>
+      <cite>- satisfied Client</cite>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: nigelchimanikire09@gmail.com</p>
+  <p>Phone: 0774993611</p>
+  <form action="mailto:nigelchimanikire09@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:10px;margin:10px 0;border:1px solid #ccc;border-radius:5px;">
+    <input type="email" name="email" placeholder="Your Email" required style="width:100%;padding:10px;margin:10px 0;border:1px solid #ccc;border-radius:5px;">
+    <textarea name="message" placeholder="Your Message" required style="width:100%;padding:10px;margin:10px 0;border:1px solid #ccc;border-radius:5px;min-height:100px;"></textarea>
+    <button type="submit" class="btn" style="width:100%;">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 NIJO IT SOLUTIONS</p>
+</footer>
+
+<script>
+  const cards = document.querySelectorAll('.card');
+
+  window.addEventListener('scroll', () => {
+    const trigger = window.innerHeight * 0.85;
+
+    cards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+
+      if(top < trigger){
+        card.classList.add('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
